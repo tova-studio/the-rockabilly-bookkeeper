@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-19T04:26:48.733Z",
+  "slug": "rockabillybooks",
+  "name": "The Rockabilly Bookkeeper",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Accountants",
+    "niche": "accountants",
+    "group": "Professional services"
+  },
+  "contact": {
+    "phone": "+642102427354",
+    "email": "ann@rockabillybooks.co.nz",
+    "address": "14 Broad St, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/108919154690838",
+    "linkedin": "https://www.linkedin.com/in/ann-jordan-3946151a"
+  },
+  "about": {
+    "overview": "Many people ask me about the name of my business. Let me explain, my husband loves hotrods and rock ‘n’ roll, we would visit car shows where I would see all these beautifully dressed ladies and I thought I might change my style. He also encouraged me to start my own business but I was always reluctant, how do you sell bookkeeping? Then one day the name “The Rockabilly Bookkeeper” came into my head and I thought “I can run with that”. I felt so strongly about the name that I set up my business the very next day.",
+    "tagline": "The Rockabilly Bookkeeper",
+    "services": [
+      "Bank Reconciliation",
+      "GST Returns",
+      "Payroll",
+      "Training",
+      "Accounts Payable"
+    ]
+  },
+  "before": {
+    "url": "https://www.rockabillybooks.co.nz/",
+    "domain": "rockabillybooks.co.nz",
+    "finalUrl": "https://www.rockabillybooks.co.nz/",
+    "title": "The Rockabilly Bookkeeper",
+    "pages": 5,
+    "score": 47,
+    "assessedAt": "2026-12-18T16:16:18.396Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2023, 3 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "6 of 6 images have no alt text (accessibility and SEO)."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/the-rockabilly-bookkeeper/",
+    "repoUrl": "https://github.com/tova-studio/the-rockabilly-bookkeeper",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-19T04:26:48.733Z"
+  }
+}
